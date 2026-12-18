@@ -1,1 +1,8 @@
-streamlit\npandas\nnumpy\nyfinance\narch\nscikit-learn\nplotly\nrequests\n
+streamlit
+pandas
+numpy
+yfinance
+arch
+scikit-learn
+plotly
+requests
